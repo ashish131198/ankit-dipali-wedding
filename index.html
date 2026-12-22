@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शुभ विवाह - अंकित आणि दिपाली</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Marathi & Elegant English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Rozha+One&family=Yatra+One&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        'gold-light': '#F3E5AB',
+                        maroon: '#6A040F',
+                        'maroon-dark': '#370617',
+                        cream: '#FFFDF7',
+                    },
+                    fontFamily: {
+                        marathi: ['"Rozha One"', 'serif'],
+                        yatra: ['"Yatra One"', 'system-ui'],
+                        script: ['"Great Vibes"', 'cursive'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #FFFDF7;
+            color: #370617;
+            overflow-x: hidden;
+        }
+        /* Subtle floral/mandala background pattern */
+        .bg-pattern {
+            background-image: radial-gradient(#D4AF37 0.75px, transparent 0.75px), radial-gradient(#D4AF37 0.75px, #FFFDF7 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+            opacity: 0.15;
+        }
+        /* Custom ornamental border */
+        .gold-border {
+            border: 2px solid #D4AF37;
+            position: relative;
+        }
+        .gold-border::before {
+            content: '';
+            position: absolute;
+            top: 4px; left: 4px; right: 4px; bottom: 4px;
+            border: 1px solid #D4AF37;
+            pointer-events: none;
+        }
+        /* Floating animation */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        /* Fade in animation */
+        .fade-in {
+            animation: fadeIn 1.2s ease-in forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Arch Frame Design like Video */
+        .arch-card {
+            border-top-left-radius: 999px;
+            border-top-right-radius: 999px;
+            border-bottom-left-radius: 16px;
+            border-bottom-right-radius: 16px;
+        }
+        /* Tassel Swing Animation */
+        @keyframes swing {
+            0% { transform: rotate(-6deg); }
+            50% { transform: rotate(6deg); }
+            100% { transform: rotate(-6deg); }
+        }
+        .animate-swing {
+            transform-origin: top center;
+            animation: swing 3s ease-in-out infinite;
+        }
+        /* Falling Petals */
+        .petal {
+            position: fixed;
+            top: -10%;
+            z-index: 5;
+            pointer-events: none;
+            animation: fall linear infinite;
+            opacity: 0.7;
+        }
+        @keyframes fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0.8; }
+            100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+        }
+        /* Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-left.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-right.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .reveal-zoom {
+            opacity: 0;
+            transform: scale(0.9);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-zoom.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+        /* Gold Shimmer Effect for Names & Headings */
+        .shimmer-text {
+            background: linear-gradient(90deg, #6A040F 0%, #D4AF37 50%, #6A040F 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 4s linear infinite;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+        /* Gentle Heartbeat Animation */
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.18); }
+        }
+        .animate-heartbeat {
+            display: inline-block;
+            animation: heartbeat 1.8s ease-in-out infinite;
+        }
+        /* Soft Glow Pulse for Important Badges */
+        @keyframes glowPulse {
+            0%, 100% { box-shadow: 0 0 15px rgba(212, 175, 55, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(212, 175, 55, 0.75); }
+        }
+        .animate-glow {
+            animation: glowPulse 3s ease-in-out infinite;
+        }
+        /* Stagger delays */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+
+        /* Our Story Special Animations */
+        .story-card {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s ease, border-color 0.4s ease;
+        }
+        .story-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+            transform: skewX(-25deg);
+            transition: left 0.85s ease;
+            pointer-events: none;
+            z-index: 20;
+        }
+        .story-card:hover::after {
+            left: 140%;
+        }
+        .story-card:hover {
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 0 25px 40px -12px rgba(106, 4, 15, 0.25), 0 0 20px rgba(212, 175, 55, 0.35);
+            border-color: #D4AF37;
+        }
+        .story-card img {
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .story-card:hover img {
+            transform: scale(1.1);
+        }
+        @keyframes storyFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+        .story-center-float {
+            animation: storyFloat 4.5s ease-in-out infinite;
+        }
+
+        /* Events Card Special Animations */
+        .event-card {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.55s ease, border-color 0.4s ease;
+        }
+        .event-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 55%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(212, 175, 55, 0.25), transparent);
+            transform: skewX(-25deg);
+            transition: left 0.8s ease;
+            pointer-events: none;
+        }
+        .event-card:hover::before {
+            left: 140%;
+        }
+        .event-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.45), 0 0 25px rgba(212, 175, 55, 0.4);
+            border-color: #D4AF37;
+        }
+        .event-card .event-icon {
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .event-card:hover .event-icon {
+            transform: scale(1.15) rotate(8deg);
+        }
+
+        /* Royal Welcome Overlay / Curtain */
+        #welcome-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: radial-gradient(circle at center, #6A040F 0%, #370617 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.9s;
+        }
+        #welcome-overlay.opened {
+            opacity: 0;
+            transform: scale(1.12);
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        /* Blessing Confetti Burst */
+        .burst-petal {
+            position: fixed;
+            pointer-events: none;
+            z-index: 90;
+            animation: burstFall 2.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes burstFall {
+            0% {
+                transform: translate(0, 0) rotate(0deg) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.4);
+                opacity: 0;
+            }
+        }
+
+      
+/* ==========================================
+   FULLY RESPONSIVE WEDDING WEBSITE
+   Mobile + Tablet + Laptop + Desktop
+========================================== */
+
+/* Prevent horizontal scrolling */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img, svg {
+    max-width: 100%;
+}
+
+/* Prevent long text from breaking layout */
+p, h1, h2, h3, a, span {
+    overflow-wrap: break-word;
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 1024px) {
+
+    section {
+        max-width: 100%;
+    }
+
+    #home {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #couple,
+    #story,
+    #venue {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .story-card:hover,
+    .event-card:hover {
+        transform: translateY(-5px);
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+
+    /* Navigation */
+    nav .max-w-6xl {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    #mobile-menu a {
+        font-size: 15px;
+        padding: 12px 5px;
+    }
+
+    /* Hero Section */
+    #home {
+        min-height: auto;
+        padding: 45px 14px;
+    }
+
+    #home .arch-card {
+        width: 100%;
+        padding: 35px 18px 28px !important;
+        border-radius: 130px 130px 20px 20px;
+    }
+
+    #home .arch-card h1 {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+        line-height: 1.35;
+    }
+
+    #home .arch-card p {
+        line-height: 1.8;
+    }
+
+    /* Wedding Date */
+    #date-reveal-card {
+        max-width: 100%;
+        padding: 15px 12px;
+    }
+
+    #date-reveal-card p {
+        font-size: 15px;
+    }
+
+    /* Countdown */
+    #countdown {
+        width: 100%;
+        gap: 7px;
+    }
+
+    #countdown > div {
+        padding: 10px 3px;
+    }
+
+    #countdown span:first-child {
+        font-size: 23px;
+    }
+
+    #countdown span:last-child {
+        font-size: 11px;
+    }
+
+    /* Couple Section */
+    #couple {
+        padding: 55px 18px;
+    }
+
+    #couple h2 {
+        font-size: 34px;
+    }
+
+    #couple .grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    #couple .grid > div {
+        padding: 25px 18px;
+    }
+
+    #couple img {
+        width: 140px;
+        height: 140px;
+    }
+
+    /* Our Story Gallery */
+    #story {
+        padding: 55px 18px;
+    }
+
+    #story h2 {
+        font-size: 34px;
+    }
+
+    #story .grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    #story .grid > div {
+        width: 100%;
+    }
+
+    #story .grid img {
+        height: 300px;
+        object-fit: cover;
+    }
+
+    #story .grid .p-6 {
+        padding: 20px;
+    }
+
+    #story .text-2xl {
+        font-size: 21px;
+    }
+
+    #story > div:last-child p {
+        font-size: 19px;
+        line-height: 1.7;
+    }
+
+    /* Events Section */
+    #events {
+        padding: 55px 18px;
+    }
+
+    #events h2 {
+        font-size: 32px;
+        line-height: 1.5;
+    }
+
+    #events .grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    #events .event-card {
+        width: 100%;
+        padding: 28px 16px;
+    }
+
+    #events .event-card p {
+        line-height: 1.8;
+    }
+
+    /* Venue Section */
+    #venue {
+        padding: 55px 18px;
+    }
+
+    #venue h2 {
+        font-size: 34px;
+    }
+
+    #venue .bg-white {
+        padding: 25px 16px;
+    }
+
+    #venue .bg-white > p {
+        font-size: 14px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    #venue .flex {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #venue .flex a,
+    #venue .flex button {
+        width: 100%;
+        min-height: 48px;
+        font-size: 13px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 30px 15px;
+    }
+
+    /* Fixed Buttons */
+    #music-toggle {
+        width: 45px;
+        height: 45px;
+        bottom: 15px;
+        left: 12px;
+    }
+
+    body > button[onclick="showerBlessings()"] {
+        right: 12px;
+        bottom: 15px;
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    /* Toast Notification */
+    #toast {
+        left: 12px;
+        right: 12px;
+        bottom: 75px;
+        width: auto;
+        justify-content: center;
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    /* Welcome Screen */
+    #welcome-overlay > div {
+        width: calc(100% - 30px);
+        margin: 15px;
+        padding: 30px 15px;
+    }
+
+    #welcome-overlay h1 {
+        font-size: 34px;
+    }
+
+    /* Animations */
+    .story-card:hover,
+    .event-card:hover {
+        transform: none;
+    }
+}
+
+/* Small Mobile Phones */
+@media screen and (max-width: 480px) {
+
+    #home {
+        padding: 35px 10px;
+    }
+
+    #home .arch-card {
+        padding: 30px 13px 25px !important;
+        border-radius: 100px 100px 18px 18px;
+    }
+
+    #home .arch-card h1 {
+        font-size: 32px;
+    }
+
+    #home .arch-card .text-xl {
+        font-size: 16px;
+    }
+
+    #countdown {
+        gap: 5px;
+    }
+
+    #countdown > div {
+        padding: 9px 2px;
+    }
+
+    #countdown span:first-child {
+        font-size: 20px;
+    }
+
+    #countdown span:last-child {
+        font-size: 10px;
+    }
+
+    #couple h2,
+    #story h2,
+    #venue h2 {
+        font-size: 29px;
+    }
+
+    #story .grid img {
+        height: 260px;
+    }
+
+    #events h2 {
+        font-size: 28px;
+    }
+
+    #date-reveal-card p.text-xl {
+        font-size: 17px;
+    }
+
+    .animate-swing {
+        display: none;
+    }
+
+    #welcome-overlay h1 {
+        font-size: 29px;
+    }
+
+    #welcome-overlay button {
+        font-size: 13px;
+        padding: 12px 22px;
+    }
+}
+
+/* Extra Small Mobile Phones - 320px */
+@media screen and (max-width: 360px) {
+
+    #home .arch-card h1 {
+        font-size: 27px;
+    }
+
+    #home .arch-card {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    #countdown span:first-child {
+        font-size: 18px;
+    }
+
+    #countdown span:last-child {
+        font-size: 9px;
+    }
+
+    #couple .grid > div {
+        padding: 20px 12px;
+    }
+
+    #story .grid img {
+        height: 230px;
+    }
+
+    #events .event-card {
+        padding: 22px 12px;
+    }
+
+    #venue .bg-white {
+        padding: 20px 12px;
+    }
+
+    #music-toggle {
+        width: 42px;
+        height: 42px;
+    }
+
+    body > button[onclick="showerBlessings()"] {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+}
+
+/* Reduce animations for users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+    </style>
+</head>
+<body class="font-sans antialiased relative">
+
+    <!-- Royal Welcome Curtain Overlay -->
+    <div id="welcome-overlay">
+        <div class="text-center px-6 py-10 max-w-md w-full mx-4 border-2 border-gold rounded-3xl bg-maroon-dark/60 backdrop-blur-md shadow-2xl relative">
+            <div class="mb-4 animate-float">
+                <i class="fas fa-om text-5xl text-gold mb-2 drop-shadow-lg"></i>
+                <p class="text-gold-light text-sm tracking-[0.25em] font-medium">॥ श्री गणेशाय नमः ॥</p>
+            </div>
+            <p class="text-gold-light/80 text-xs uppercase tracking-[0.2em] mb-3">सस्नेह निमंत्रण</p>
+            <h1 class="font-marathi text-4xl md:text-5xl text-gold mb-2">अंकित <span class="text-rose-400 text-3xl animate-heartbeat">❤</span> दिपाली</h1>
+            <p class="text-cream/80 text-xs md:text-sm mb-8">शुभ विवाह सोहळा • २०२७</p>
+            <button onclick="openInvitation()" class="bg-gold text-maroon-dark font-bold px-8 py-3.5 rounded-full shadow-xl hover:bg-gold-light hover:scale-105 transition-all duration-300 animate-glow flex items-center gap-2 mx-auto">
+                <i class="fas fa-envelope-open-text"></i> निमंत्रण उघडा
+            </button>
+        </div>
+    </div>
+
+    <!-- Background Pattern Overlay -->
+    <div class="fixed inset-0 bg-pattern pointer-events-none z-0"></div>
+
+    <!-- Floating Lanterns (Left & Right) -->
+    <div class="fixed top-16 left-3 md:left-10 z-20 pointer-events-none animate-swing hidden sm:block">
+        <div class="w-[1px] h-16 bg-gold mx-auto"></div>
+        <i class="fas fa-lightbulb text-2xl md:text-3xl text-gold drop-shadow-md"></i>
+    </div>
+    <div class="fixed top-16 right-3 md:right-10 z-20 pointer-events-none animate-swing hidden sm:block" style="animation-delay: 1s;">
+        <div class="w-[1px] h-12 bg-gold mx-auto"></div>
+        <i class="fas fa-lightbulb text-2xl md:text-3xl text-gold drop-shadow-md"></i>
+    </div>
+
+    <!-- Petals Container -->
+    <div id="petals-container"></div>
+
+    <!-- Music Toggle Button -->
+    <button id="music-toggle" onclick="toggleMusic()" title="संगीत सुरू / बंद करा" class="fixed bottom-5 left-5 z-50 w-12 h-12 rounded-full bg-maroon text-gold border-2 border-gold shadow-xl flex items-center justify-center hover:scale-110 transition">
+        <i id="music-icon" class="fas fa-volume-mute text-lg"></i>
+    </button>
+
+    <!-- Shower Blessings (Flowers Burst) Floating Button -->
+    <button onclick="showerBlessings()" title="वधू-वरांना आशीर्वाद द्या / फुलांचा वर्षाव करा" class="fixed bottom-5 right-5 z-50 bg-maroon text-gold border-2 border-gold px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2 hover:scale-105 transition animate-glow text-sm font-semibold">
+        <i class="fas fa-spa text-yellow-300"></i>
+        <span class="hidden sm:inline">आशीर्वाद द्या</span>
+    </button>
+   <!-- Wedding Background Music -->
+<audio id="bg-music" loop preload="auto">
+    <source src="./wedding-music.mp3.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-maroon-dark/95 backdrop-blur-md text-gold-light shadow-lg border-b border-gold/30">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#home" class="font-yatra text-xl md:text-2xl text-gold tracking-wide">अंकित <span class="text-white text-sm">❤</span> दिपाली</a>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#home" class="hover:text-gold transition">मुख्यपान</a>
+                <a href="#couple" class="hover:text-gold transition">वधू-वर</a>
+                <a href="#story" class="hover:text-gold transition">आमची कहाणी</a>
+                <a href="#events" class="hover:text-gold transition">कार्यक्रम</a>
+                <a href="#venue" class="hover:text-gold transition">स्थळ</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gold text-xl focus:outline-none p-2">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-maroon px-4 pb-4 space-y-2 border-t border-gold/20">
+            <a href="#home" class="block py-2 text-gold-light hover:text-gold border-b border-gold/10">मुख्यपान</a>
+            <a href="#couple" class="block py-2 text-gold-light hover:text-gold border-b border-gold/10">वधू-वर</a>
+            <a href="#story" class="block py-2 text-gold-light hover:text-gold border-b border-gold/10">आमची कहाणी</a>
+            <a href="#events" class="block py-2 text-gold-light hover:text-gold border-b border-gold/10">कार्यक्रम</a>
+            <a href="#venue" class="block py-2 text-gold-light hover:text-gold">स्थळ</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Arch Design inspired by Video) -->
+    <section id="home" class="relative z-10 min-h-[90vh] flex flex-col items-center justify-center text-center px-4 py-12">
+        <div class="max-w-2xl w-full bg-white/85 backdrop-blur-sm p-8 md:p-14 arch-card shadow-2xl border-2 border-gold fade-in">
+            <!-- Ganesha Icon / Mantra -->
+            <div class="mb-4 animate-float">
+                <i class="fas fa-om text-4xl text-maroon mb-2"></i>
+                <p class="text-maroon font-semibold text-sm md:text-base tracking-widest">॥ श्री गणेशाय नमः ॥</p>
+            </div>
+            
+            <p class="text-gray-600 text-xs md:text-sm uppercase tracking-[0.2em] mb-4">सस्नेह निमंत्रण</p>
+            
+            <!-- Couple Names -->
+            <h1 class="font-marathi text-5xl md:text-7xl text-maroon mb-2 leading-tight shimmer-text">
+                चि. अंकित
+            </h1>
+            <div class="flex items-center justify-center gap-4 my-2">
+                <span class="h-[1px] w-12 md:w-20 bg-gold"></span>
+                <span class="font-yatra text-2xl md:text-3xl text-gold animate-heartbeat">आणि</span>
+                <span class="h-[1px] w-12 md:w-20 bg-gold"></span>
+            </div>
+            <h1 class="font-marathi text-5xl md:text-7xl text-maroon mb-6 leading-tight shimmer-text">
+                चि. सौ. कां. दिपाली
+            </h1>
+
+            <p class="text-gray-700 text-sm md:text-base mb-8 max-w-xl mx-auto leading-relaxed">
+                यांचा शुभविवाह सोहळा आमच्या स्नेहपूर्ण उपस्थितीत संपन्न होत आहे. या मंगल प्रसंगी आपण सहकुटुंब उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, ही नम्र विनंती.
+            </p>
+
+            <!-- Interactive Save the Date / Tassel Reveal -->
+            <div class="mb-4 flex flex-col items-center">
+                <div id="tassel-wrapper" class="flex flex-col items-center select-none cursor-grab active:cursor-grabbing touch-none">
+                    <span id="tassel-hint" class="text-xs text-maroon font-semibold mb-1 animate-bounce">तारीख पाहण्यासाठी खाली खेचा 👇</span>
+                    <div id="tassel-string" class="w-1 bg-gold transition-all duration-150" style="height: 36px;"></div>
+                    <div id="tassel-handle" class="w-8 h-8 rounded-full bg-maroon border-2 border-gold flex items-center justify-center text-gold text-sm shadow-lg hover:scale-110 transition-transform">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wedding Date Badge (Revealed on pull down) -->
+            <div id="date-reveal-container" class="overflow-hidden transition-all duration-700 ease-out max-h-0 opacity-0 scale-95 mb-2">
+                <div id="date-reveal-card" class="inline-block bg-maroon text-gold-light px-8 py-4 rounded-xl shadow-lg border border-gold/50 mb-4 transition-all duration-500 animate-glow">
+                    <p class="text-xs uppercase tracking-widest text-gold mb-1">शुभ मुहूर्त</p>
+                    <p class="text-xl md:text-2xl font-bold">रविवार, २१ फेब्रुवारी २०२७</p>
+                    <p class="text-sm mt-1">दुपारी १२:२७ वा.</p>
+                    <button onclick="addToCalendar()" class="mt-3 bg-gold text-maroon-dark text-xs font-bold px-4 py-1.5 rounded-full hover:bg-gold-light transition shadow">
+                        <i class="far fa-calendar-plus mr-1"></i> Add to Calendar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div id="countdown" class="grid grid-cols-4 gap-2 md:gap-4 max-w-md mx-auto mt-2">
+                <div class="bg-cream border border-gold/40 p-3 rounded-lg shadow-sm">
+                    <span id="days" class="block text-2xl md:text-3xl font-bold text-maroon">00</span>
+                    <span class="text-xs text-gray-600">दिवस</span>
+                </div>
+                <div class="bg-cream border border-gold/40 p-3 rounded-lg shadow-sm">
+                    <span id="hours" class="block text-2xl md:text-3xl font-bold text-maroon">00</span>
+                    <span class="text-xs text-gray-600">तास</span>
+                </div>
+                <div class="bg-cream border border-gold/40 p-3 rounded-lg shadow-sm">
+                    <span id="minutes" class="block text-2xl md:text-3xl font-bold text-maroon">00</span>
+                    <span class="text-xs text-gray-600">मिनिटे</span>
+                </div>
+                <div class="bg-cream border border-gold/40 p-3 rounded-lg shadow-sm">
+                    <span id="seconds" class="block text-2xl md:text-3xl font-bold text-maroon">00</span>
+                    <span class="text-xs text-gray-600">सेकंद</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Couple Section -->
+    <section id="couple" class="relative z-10 py-16 px-4 max-w-5xl mx-auto">
+        <div class="text-center mb-12 reveal">
+            <h2 class="font-marathi text-4xl md:text-5xl text-maroon mb-2">वधू आणि वर</h2>
+            <div class="h-1 w-24 bg-gold mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+            <!-- Groom Card -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gold/30 text-center hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 reveal-left">
+                <div class="w-40 h-40 mx-auto rounded-full overflow-hidden border-4 border-gold mb-6 shadow-md bg-cream flex items-center justify-center">
+                    <img src="Ankit.jpeg" alt="अंकित" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://placehold.co/300x300/6A040F/F3E5AB?text=Ankit';">
+                </div>
+                <h3 class="font-marathi text-3xl text-maroon mb-1">चि. अंकित</h3>
+                <p class="text-gold font-semibold text-sm mb-3">वर</p>
+                <p class="text-gray-700 text-sm leading-relaxed">
+                    सौ. अनिता आणि श्री. अशोक बाईत<br>
+                    यांचे चिरंजीव.<br>
+                    <span class="text-gray-500 text-xs mt-1 block">रा. गोरेगाव (पश्चिम), मुंबई, महाराष्ट्र</span>
+                </p>
+            </div>
+
+            <!-- Bride Card -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gold/30 text-center hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 reveal-right delay-200">
+                <div class="w-40 h-40 mx-auto rounded-full overflow-hidden border-4 border-gold mb-6 shadow-md bg-cream flex items-center justify-center">
+                    <img src="Deepali.jpeg" alt="दिपाली" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://placehold.co/300x300/6A040F/F3E5AB?text=Deepali';">
+                </div>
+                <h3 class="font-marathi text-3xl text-maroon mb-1">चि. सौ. कां. दिपाली</h3>
+                <p class="text-gold font-semibold text-sm mb-3">वधू</p>
+                <p class="text-gray-700 text-sm leading-relaxed">
+                    सौ. गीता आणि श्री. लक्ष्मण मालुसरे<br>
+                    यांची लाडकी कन्या.<br>
+                    <span class="text-gray-500 text-xs mt-1 block">रा. गोरेगाव (पश्चिम), मुंबई, महाराष्ट्र</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+ 
+<!-- BEAUTIFUL OUR STORY PHOTO GALLERY -->
+<section id="story" class="relative z-10 py-20 px-4 max-w-6xl mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-14 reveal">
+        <p class="text-gold text-sm tracking-[4px] mb-3">
+            OUR BEAUTIFUL MEMORIES
+        </p>
+
+        <h2 class="font-marathi text-4xl md:text-5xl text-maroon mb-3">
+            आमची कहाणी ❤️
+        </h2>
+
+        <p class="text-gray-600 text-sm">
+            आमच्या प्रवासातील काही खास आणि अविस्मरणीय क्षण
+        </p>
+
+        <div class="h-1 w-24 bg-gold mx-auto mt-4 rounded-full"></div>
+    </div>
+
+    <!-- Photo Gallery -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- PHOTO 1 -->
+        <div class="group bg-white rounded-2xl overflow-hidden
+                    shadow-lg border border-gold/30
+                    hover:shadow-2xl hover:-translate-y-2
+                    transition-all duration-500 reveal-left">
+
+            <div class="relative overflow-hidden h-80">
+                <img
+                    src="Image 1.jpeg"
+                    alt="पहिली भेट"
+                    class="w-full h-full object-cover object-top
+                           group-hover:scale-110 transition-transform duration-700"
+                    onerror="this.onerror=null; this.src='https://placehold.co/400x500/370617/F3E5AB?text=First+Meet';">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/50 to-transparent"></div>
+
+                <span class="absolute bottom-4 left-4 text-white
+                             text-sm tracking-widest">
+                </span>
+            </div>
+
+            <div class="p-6 text-center">
+                <h3 class="font-marathi text-2xl text-maroon mb-2">
+                    पहिली भेट ❤️
+                </h3>
+
+                <p class="text-sm text-gray-500">
+                    जून २०१०
+                </p>
+
+                <div class="w-12 h-0.5 bg-gold mx-auto mt-4"></div>
+            </div>
+        </div>
+
+
+        <!-- PHOTO 2 -->
+        <div class="group bg-white rounded-2xl overflow-hidden
+                    shadow-xl border-2 border-gold/50
+                    hover:shadow-2xl hover:-translate-y-2
+                    transition-all duration-500 reveal-zoom">
+
+            <div class="relative overflow-hidden h-80">
+                <img
+                    src="Image 2.jpeg"
+                    alt="एक सुंदर प्रवास"
+                    class="w-full h-full object-cover object-top
+                           group-hover:scale-110 transition-transform duration-700"
+                    onerror="this.onerror=null; this.src='https://placehold.co/400x500/6A040F/F3E5AB?text=Our+Trip';">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/50 to-transparent"></div>
+
+                <span class="absolute bottom-4 left-4 text-white
+                             text-sm tracking-widest">
+                </span>
+            </div>
+
+            <div class="p-6 text-center">
+                <h3 class="font-marathi text-2xl text-maroon mb-2">
+                    एक सुंदर प्रवास 💕
+                </h3>
+
+                <p class="text-sm text-gray-500">
+                    १७ जुलै २०११
+                </p>
+
+                <div class="w-12 h-0.5 bg-gold mx-auto mt-4"></div>
+            </div>
+        </div>
+
+
+        <!-- PHOTO 3 -->
+        <div class="group bg-white rounded-2xl overflow-hidden
+                    shadow-lg border border-gold/30
+                    hover:shadow-2xl hover:-translate-y-2
+                    transition-all duration-500 reveal-right">
+
+            <div class="relative overflow-hidden h-80">
+                <img
+                    src="Image 3.jpeg"
+                    alt="शुभ साखरपुडा"
+                    class="w-full h-full object-cover object-center
+                           group-hover:scale-110 transition-transform duration-700"
+                    onerror="this.onerror=null; this.src='https://placehold.co/400x500/370617/F3E5AB?text=Engagement';">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/50 to-transparent"></div>
+
+                <span class="absolute bottom-4 left-4 text-white
+                             text-sm tracking-widest">
+                </span>
+            </div>
+
+            <div class="p-6 text-center">
+                <h3 class="font-marathi text-2xl text-maroon mb-2">
+                    साखरपुडा 💍
+                </h3>
+
+                <p class="text-sm text-gray-500">
+                    १३ डिसेंबर २०२६
+                </p>
+
+                <div class="w-12 h-0.5 bg-gold mx-auto mt-4"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Message -->
+    <div class="text-center mt-14">
+        <p class="font-marathi text-2xl text-maroon">
+            काही क्षण आठवणी बनतात, आणि काही आठवणी आयुष्यभर सोबत राहतात... ❤️
+        </p>
+    </div>
+
+</section>
+
+
+    <!-- Events Schedule Section -->
+    <section id="events" class="relative z-10 py-16 px-4 bg-maroon text-cream">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12 reveal">
+                <h2 class="font-marathi text-4xl md:text-5xl text-gold mb-2">विवाह सोहळ्याचे कार्यक्रम</h2>
+                <p class="text-gold-light/80 text-sm">या आनंदोत्सवात आपल्या सहभागाची आम्ही आतुरतेने वाट पाहत आहोत</p>
+                <div class="h-1 w-24 bg-gold mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto items-stretch">
+                <!-- Event 1: Haldi -->
+                <div class="event-card bg-maroon-dark/80 border border-yellow-400/60 p-8 rounded-2xl text-center flex flex-col justify-center items-center shadow-lg reveal-left">
+                    <!-- Haldi Theme Doodle: Marigold Garland & Haldi Bowl SVG -->
+                    <div class="event-icon w-24 h-24 mx-auto mb-4 flex items-center justify-center">
+                        <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-md" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Marigold Toran / Garland -->
+                            <path d="M10 25 Q60 45 110 25" stroke="#F59E0B" stroke-width="2" fill="none"/>
+                            <circle cx="20" cy="29" r="7" fill="#FBBF24"/>
+                            <circle cx="38" cy="34" r="8" fill="#F59E0B"/>
+                            <circle cx="60" cy="37" r="9" fill="#FBBF24"/>
+                            <circle cx="82" cy="34" r="8" fill="#F59E0B"/>
+                            <circle cx="100" cy="29" r="7" fill="#FBBF24"/>
+                            <!-- Cute Mango Leaves -->
+                            <path d="M29 31 Q25 45 29 50 Q33 45 29 31Z" fill="#22C55E"/>
+                            <path d="M91 31 Q87 45 91 50 Q95 45 91 31Z" fill="#22C55E"/>
+                            <!-- Haldi Bowl / Urli -->
+                            <ellipse cx="60" cy="76" rx="28" ry="8" fill="#FACC15"/>
+                            <path d="M32 76 C32 98 88 98 88 76 Z" fill="#D4AF37" stroke="#FEF08A" stroke-width="2"/>
+                            <!-- Haldi Paste Mound -->
+                            <path d="M40 76 Q60 55 80 76 Z" fill="#EAB308"/>
+                            <!-- Sparkles -->
+                            <circle cx="48" cy="60" r="2" fill="#FEF08A"/>
+                            <circle cx="72" cy="62" r="2.5" fill="#FEF08A"/>
+                            <circle cx="60" cy="52" r="2" fill="#FDE047"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-marathi text-2xl text-yellow-300 mb-2">हळद समारंभ</h3>
+                    <p class="text-sm font-medium text-white mb-1"><i class="far fa-calendar-alt mr-2 text-yellow-400"></i>शनिवार, २० फेब्रुवारी २०२७</p>
+                    <p class="text-sm text-gold-light/80 mb-3"><i class="far fa-clock mr-2 text-yellow-400"></i>सायंकाळी ०५:०० वाजता</p>
+                    <p class="text-xs text-gray-300">गोरेगाव (पश्चिम), मुंबई</p>
+                </div>
+
+                <!-- Event 2: Wedding -->
+                <div class="event-card bg-maroon-dark/80 border-2 border-gold p-8 rounded-2xl text-center shadow-xl flex flex-col justify-center items-center reveal-right delay-200 animate-glow">
+                    <!-- Wedding Theme Doodle: Cute Bride & Groom Couple SVG -->
+                    <div class="event-icon w-28 h-24 mx-auto mb-4 flex items-center justify-center">
+                        <svg viewBox="0 0 140 120" class="w-full h-full drop-shadow-md" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Top Heart -->
+                            <path d="M70 28 C70 28 58 18 58 11 C58 6 62 3 66 3 C68 3 70 5 70 7 C70 5 72 3 74 3 C78 3 82 6 82 11 C82 18 70 28 70 28 Z" fill="#F43F5E"/>
+                            <!-- Groom (Left) -->
+                            <!-- Turban (Pheta) -->
+                            <ellipse cx="44" cy="40" rx="16" ry="9" fill="#D4AF37"/>
+                            <path d="M28 40 Q44 26 60 40" fill="#F3E5AB"/>
+                            <!-- Head -->
+                            <circle cx="44" cy="54" r="11" fill="#FDE68A"/>
+                            <!-- Sherwani Body -->
+                            <path d="M26 105 Q26 70 44 70 Q62 70 62 105 Z" fill="#FFFDF7" stroke="#D4AF37" stroke-width="2"/>
+                            <!-- Groom Garland (Varmala) -->
+                            <path d="M35 72 Q44 88 53 72" stroke="#F43F5E" stroke-width="3" fill="none" stroke-dasharray="3,2"/>
+                            <!-- Bride (Right) -->
+                            <!-- Hair & Bun (Ambada) -->
+                            <circle cx="96" cy="42" r="13" fill="#370617"/>
+                            <!-- Gajra Flowers -->
+                            <circle cx="96" cy="30" r="3" fill="#FFFDF7"/>
+                            <circle cx="88" cy="33" r="3" fill="#FFFDF7"/>
+                            <circle cx="104" cy="33" r="3" fill="#FFFDF7"/>
+                            <!-- Head -->
+                            <circle cx="96" cy="55" r="11" fill="#FDE68A"/>
+                            <!-- Bindi -->
+                            <circle cx="96" cy="51" r="1.5" fill="#DC2626"/>
+                            <!-- Saree Body -->
+                            <path d="M78 105 Q78 70 96 70 Q114 70 114 105 Z" fill="#15803D" stroke="#D4AF37" stroke-width="2"/>
+                            <!-- Saree Pallu -->
+                            <path d="M84 74 L110 105" stroke="#D4AF37" stroke-width="2.5"/>
+                            <!-- Bride Garland (Varmala) -->
+                            <path d="M87 72 Q96 88 105 72" stroke="#F43F5E" stroke-width="3" fill="none" stroke-dasharray="3,2"/>
+                            <!-- Mangal Kalash in Center -->
+                            <ellipse cx="70" cy="98" rx="9" ry="7" fill="#D4AF37"/>
+                            <path d="M64 91 L70 81 L76 91 Z" fill="#22C55E"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-marathi text-2xl text-gold mb-2">शुभ मुहूर्त व भोजन</h3>
+                    <p class="text-sm font-medium text-white mb-1"><i class="far fa-calendar-alt mr-2 text-gold"></i>रविवार, २१ फेब्रुवारी २०२७</p>
+                    <p class="text-sm text-gold-light/80 mb-3"><i class="far fa-clock mr-2 text-gold"></i>दुपारी १२:३५ वाजता</p>
+                    <p class="text-xs text-gray-300">भूषण बॅंक्वेट हॉल, गोरेगाव (पश्चिम), मुंबई</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venue Section -->
+    <section id="venue" class="relative z-10 py-16 px-4 max-w-4xl mx-auto text-center">
+        <div class="mb-10 reveal">
+            <h2 class="font-marathi text-4xl md:text-5xl text-maroon mb-2">विवाह स्थळ</h2>
+            <div class="h-1 w-24 bg-gold mx-auto rounded-full"></div>
+        </div>
+
+        <div class="bg-white p-8 md:p-10 rounded-2xl shadow-xl border border-gold/30 reveal-zoom">
+            <i class="fas fa-map-marker-alt text-4xl text-maroon mb-4 animate-bounce"></i>
+            <h3 class="text-2xl font-bold text-maroon mb-2">भूषण बॅंक्वेट हॉल</h3>
+            <p class="text-gray-600 mb-6">
+                Plot No. 95, Next to Navjeevan Sanskar Dham, Near Kallol Kali Mandir, Bangur Nagar, Goregaon (W), Mumbai-104.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://maps.app.goo.gl/BNhboZZL8wdG3djp9" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center justify-center bg-maroon text-gold-light px-6 py-3 rounded-xl font-medium hover:bg-maroon-dark transition shadow-md">
+                    <i class="fas fa-directions mr-2"></i> Google Maps वर पहा
+                </a>
+                <button onclick="copyAddress()" 
+                   class="inline-flex items-center justify-center bg-cream text-maroon border border-maroon/30 px-6 py-3 rounded-xl font-medium hover:bg-gold-light/30 transition">
+                    <i class="far fa-copy mr-2"></i> पत्ता कॉपी करा
+                </button>
+                <button onclick="shareOnWhatsApp()" 
+                   class="inline-flex items-center justify-center bg-emerald-700 text-white px-6 py-3 rounded-xl font-medium hover:bg-emerald-800 transition shadow-md">
+                    <i class="fab fa-whatsapp mr-2 text-lg"></i> WhatsApp शेअर
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-10 bg-maroon-dark text-gold-light py-8 text-center px-4 border-t border-gold/30">
+        <p class="font-yatra text-xl text-gold mb-2"> आपले नम्र </p>
+        <p class="text-sm mb-4">समस्त बाईत आणि मालुसरे परिवार</p>
+        <p class="text-xs text-gray-400">सस्नेह निमंत्रण</p>
+    </footer>
+
+    <!-- Custom Toast Notification Box (No alerts) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 bg-maroon-dark text-gold-light border border-gold px-6 py-3 rounded-xl shadow-2xl transform translate-y-24 opacity-0 transition-all duration-300 flex items-center gap-3">
+        <i class="fas fa-check-circle text-gold"></i>
+        <span id="toast-message">संदेश</span>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Countdown Timer Logic
+        const weddingDate = new Date("Feb 21, 2027 12:27:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
+
+            if (distance < 0) {
+                document.getElementById("countdown").innerHTML = "<div class='col-span-4 text-maroon font-bold py-2'>शुभ विवाह संपन्न!</div>";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = String(days).padStart(2, '0');
+            document.getElementById("hours").innerText = String(hours).padStart(2, '0');
+            document.getElementById("minutes").innerText = String(minutes).padStart(2, '0');
+            document.getElementById("seconds").innerText = String(seconds).padStart(2, '0');
+        }
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // Toast Notification Helper
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            if (!toast || !toastMsg) return;
+            toastMsg.innerText = message;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+
+        // Copy Address Helper
+        function copyAddress() {
+            const address = "भूषण बॅंक्वेट हॉल, Plot No. 95, Next to Navjeevan Sanskar Dham, Near Kallol Kali Mandir, Bangur Nagar, Goregaon (W), Mumbai-104.";
+            navigator.clipboard.writeText(address).then(() => {
+                showToast("पत्ता कॉपी केला आहे!");
+            }).catch(() => {
+                showToast("पत्ता कॉपी करण्यात अडचण आली.");
+            });
+        }
+
+        // Music Toggle Logic
+        let isMusicPlaying = false;
+        function toggleMusic() {
+            const music = document.getElementById('bg-music');
+            const icon = document.getElementById('music-icon');
+            if (!music || !icon) return;
+
+            if (isMusicPlaying) {
+                music.pause();
+                icon.classList.remove('fa-volume-up');
+                icon.classList.add('fa-volume-mute');
+                isMusicPlaying = false;
+            } else {
+                music.play().then(() => {
+                    icon.classList.remove('fa-volume-mute');
+                    icon.classList.add('fa-volume-up');
+                    isMusicPlaying = true;
+                }).catch(() => {
+                    showToast("कृपया संगीत सुरू करण्यासाठी पुन्हा टॅप करा.");
+                });
+            }
+        }
+
+        // Tassel Reveal Animation Logic (Real Pull-Down Drag + Touch + Click)
+        let isDateRevealed = false;
+        let isDraggingTassel = false;
+        let tasselStartY = 0;
+
+        const tasselWrapper = document.getElementById('tassel-wrapper');
+        const tasselString = document.getElementById('tassel-string');
+        const tasselHint = document.getElementById('tassel-hint');
+        const tasselHandle = document.getElementById('tassel-handle');
+        const dateContainer = document.getElementById('date-reveal-container');
+        const dateCard = document.getElementById('date-reveal-card');
+
+        function revealDate() {
+            if (isDateRevealed) {
+                // Toggle gentle highlight if clicked again
+                dateCard.classList.add('ring-4', 'ring-gold', 'scale-105');
+                setTimeout(() => dateCard.classList.remove('ring-4', 'ring-gold', 'scale-105'), 1000);
+                return;
+            }
+            isDateRevealed = true;
+            tasselString.style.height = '18px';
+            tasselHint.innerText = 'शुभ मुहूर्त उघडला आहे ✨';
+            tasselHint.classList.remove('animate-bounce');
+            tasselHandle.innerHTML = '<i class="fas fa-check text-xs"></i>';
+
+            dateContainer.classList.remove('max-h-0', 'opacity-0', 'scale-95');
+            dateContainer.classList.add('max-h-64', 'opacity-100', 'scale-100');
+            dateCard.classList.add('ring-4', 'ring-gold', 'scale-105');
+            showToast("शुभ मुहूर्त: रविवार, २१ फेब्रुवारी २०२७!");
+            setTimeout(() => {
+                dateCard.classList.remove('ring-4', 'ring-gold', 'scale-105');
+            }, 1500);
+        }
+
+        function startTasselDrag(clientY) {
+            if (isDateRevealed) return;
+            isDraggingTassel = true;
+            tasselStartY = clientY;
+        }
+
+        function moveTasselDrag(clientY) {
+            if (!isDraggingTassel || isDateRevealed) return;
+            const deltaY = Math.max(0, Math.min(80, clientY - tasselStartY));
+            tasselString.style.height = (36 + deltaY) + 'px';
+            if (deltaY >= 45) {
+                isDraggingTassel = false;
+                revealDate();
+            }
+        }
+
+        function endTasselDrag() {
+            if (!isDraggingTassel) return;
+            isDraggingTassel = false;
+            if (!isDateRevealed) {
+                tasselString.style.height = '36px';
+            }
+        }
+
+        if (tasselWrapper) {
+            // Mouse events
+            tasselWrapper.addEventListener('mousedown', (e) => startTasselDrag(e.clientY));
+            window.addEventListener('mousemove', (e) => moveTasselDrag(e.clientY));
+            window.addEventListener('mouseup', endTasselDrag);
+
+            // Touch events for mobile
+            tasselWrapper.addEventListener('touchstart', (e) => startTasselDrag(e.touches[0].clientY), { passive: true });
+            window.addEventListener('touchmove', (e) => {
+                if (isDraggingTassel) moveTasselDrag(e.touches[0].clientY);
+            }, { passive: true });
+            window.addEventListener('touchend', endTasselDrag);
+
+            // Fallback click support
+            tasselWrapper.addEventListener('click', () => {
+                if (!isDateRevealed) revealDate();
+            });
+        }
+
+        // Add to Calendar Function (Google Calendar Link)
+        function addToCalendar() {
+            const title = encodeURIComponent("शुभ विवाह - अंकित आणि दिपाली");
+            const details = encodeURIComponent("आपण सहकुटुंब उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत.");
+            const location = encodeURIComponent("भूषण बॅंक्वेट हॉल, गोरेगाव (पश्चिम)");
+            const dates = "20270221T070500Z/20270221T100000Z";
+            const url = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&details=${details}&location=${location}&dates=${dates}`;
+            window.open(url, '_blank');
+        }
+
+        // Falling Petals Generator
+        function createPetals() {
+            const container = document.getElementById('petals-container');
+            const colors = ['#D4AF37', '#F3E5AB', '#E07A5F', '#F2CC8F'];
+            for (let i = 0; i < 12; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                petal.style.left = Math.random() * 100 + 'vw';
+                petal.style.animationDuration = (Math.random() * 6 + 6) + 's';
+                petal.style.animationDelay = (Math.random() * 5) + 's';
+                petal.innerHTML = `<i class="fas fa-spa" style="color:${colors[i % colors.length]}; font-size:${Math.random() * 10 + 12}px;"></i>`;
+                container.appendChild(petal);
+            }
+        }
+        window.addEventListener('load', createPetals);
+
+        // Scroll Reveal Observer for smooth animations on scroll
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-zoom').forEach(el => {
+            revealObserver.observe(el);
+        });
+
+        // Royal Welcome Overlay Open Function
+        function openInvitation() {
+            const overlay = document.getElementById('welcome-overlay');
+            if (overlay) {
+                overlay.classList.add('opened');
+            }
+            // Start background music automatically on user click
+            if (!isMusicPlaying) {
+                toggleMusic();
+            }
+            // Trigger celebratory flower shower
+            showerBlessings();
+        }
+
+        // Shower Blessings (Flower Confetti Burst)
+        function showerBlessings() {
+            const colors = ['#D4AF37', '#FBBF24', '#F43F5E', '#FDE047', '#FFFFFF'];
+            const icons = ['fa-spa', 'fa-heart', 'fa-star'];
+            const count = 28;
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('i');
+                const icon = icons[Math.floor(Math.random() * icons.length)];
+                el.className = `fas ${icon} burst-petal`;
+                el.style.color = colors[Math.floor(Math.random() * colors.length)];
+                el.style.fontSize = (Math.random() * 14 + 14) + 'px';
+                el.style.left = (Math.random() * 80 + 10) + 'vw';
+                el.style.top = (Math.random() * 20 + 70) + 'vh';
+                el.style.setProperty('--tx', (Math.random() * 260 - 130) + 'px');
+                el.style.setProperty('--ty', (-(Math.random() * 420 + 200)) + 'px');
+                el.style.setProperty('--rot', (Math.random() * 720 - 360) + 'deg');
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 2700);
+            }
+            showToast("आपल्या शुभाशीर्वादाबद्दल मनःपूर्वक धन्यवाद! 🙏");
+        }
+
+        // WhatsApp Share Helper
+        function shareOnWhatsApp() {
+            const text = encodeURIComponent("॥ श्री गणेशाय नमः ॥\n\nचि. अंकित आणि चि. सौ. कां. दिपाली यांच्या शुभविवाह सोहळ्याचे सस्नेह निमंत्रण!\nआपण सहकुटुंब उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत.\n\nस्थळ: भूषण बॅंक्वेट हॉल, गोरेगाव (पश्चिम), मुंबई.");
+            window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
+        }
+    </script>
+</body>
+</html>
